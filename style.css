@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    z-index: 10;
+}
+
+.navbar a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("images/hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+}
+
+.hero-content span {
+    font-style: italic;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn-light {
+    background: white;
+    color: black;
+    padding: 12px 20px;
+    border: none;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+/* SERVICES */
+.services {
+    background: black;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    text-align: center;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: #f5f1eb;
+    color: black;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.newsletter span {
+    font-style: italic;
+}
+
+.newsletter-form {
+    margin-top: 20px;
+}
+
+.newsletter input {
+    padding: 12px;
+    width: 250px;
+}
+
+.newsletter button {
+    padding: 12px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #f5f1eb;
+    color: gray;
+    text-align: center;
+    padding: 20px;
+}
