@@ -9,7 +9,6 @@ body {
     color: white;
 }
 
-/* NAVBAR */
 .navbar {
     position: absolute;
     width: 100%;
@@ -25,20 +24,20 @@ body {
     color: white;
 }
 
-/* HERO */
-.hero {
+.showcase {
     height: 100vh;
     background: url("images/hero.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
     padding-left: 80px;
+    position: relative;
 }
 
-.hero-content h1 {
+.showcase-text h1 {
     font-size: 60px;
 }
 
-.hero-content span {
+.showcase-text span {
     font-style: italic;
 }
 
@@ -63,7 +62,14 @@ body {
     cursor: pointer;
 }
 
-/* SERVICES */
+.showcase-image {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 50%;
+    height: auto;
+}
+
 .services {
     background: black;
     display: flex;
@@ -72,7 +78,6 @@ body {
     text-align: center;
 }
 
-/* NEWSLETTER */
 .newsletter {
     background: #f5f1eb;
     color: black;
